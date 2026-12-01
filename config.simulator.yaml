@@ -1,0 +1,13 @@
+# Startkonfiguration für werma-app-server.
+#
+# start.sh / start.bat kopieren diese Datei nach server/config.yaml, wenn dort noch keine liegt.
+# Danach gilt nur noch server/config.yaml; Änderungen hier wirken sich nicht mehr aus.
+# Alle Einstellungen: README.md (Abschnitt "Konfiguration") und server/config.example.yaml.
+
+server:
+  port: 3000                 # bei Änderung auch API_URL anpassen (README.md)
+
+signalTower:
+  # "simulator" ersetzt die Ampel durch eine Simulation im Server.
+  # Echte Ampel: COM5 (Windows), /dev/ttyUSB0 (Linux), /dev/cu.usbserial-… (macOS)
+  serialPort: simulator
